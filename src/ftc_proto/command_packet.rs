@@ -184,6 +184,7 @@ pub enum OpModeFlavor {
     Autonomous,
     System,
     Teleop,
+    Utility,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq, PartialOrd, Ord)]
@@ -193,6 +194,9 @@ pub enum OpModeSource {
     AndroidStudio,
     Blockly,
     ExternalLibrary,
+
+    #[serde(rename = "BUILTIN")]
+    BuiltIn,
 
     #[serde(rename = "ONBOTJAVA")]
     OnbotJava,
